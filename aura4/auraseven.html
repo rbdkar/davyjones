@@ -12,91 +12,96 @@
 <body>
     <h1>Blog do Davy Jones</h1> <!-- "<h1></h1>" Tag para titulo-->
     <h2>- "Eu zerei todos os jogos" Gustavo Sanches Matsufugi</h2> <!-- "<h2></h2>" Tag para sub-titulo-->
-    <hr color="black">
-    <h2>Todas as formas do Mago Davy Jones:</h2> <!-- "<h2></h2>" Tag para sub-titulo², vai até o h6-->
-    
-    <img src="img/maxresdefault.jpg" alt="" width="540">
-   
+        
+    <h2 class="titulo-davy">Todas as formas do Mago Davy Jones:</h2> <!-- "<h2></h2>" Tag para sub-titulo², vai até o h6-->
+        <hr>
+    <img src="img/maxresdefault.jpg" alt="Davy Jones" width="540">
+        
     <h3>Forma Gorda Original (Poder Maximo)</h3> <!-- "<u></u> Tag para sublinhar"-->
-
-    <hr color="black">
-
-    <img src="img/Davy Jones.jpeg" width="450">
-
+        <hr>
+    <img src="img/DavyJones.jpeg" alt="Davy Jones" width="540">
+        
     <h3>Davy Jones Versão Sombria (Poder Oculto)</h3>
-
-    <hr color="black">
- 
-    <img src="img/Magro.webp" alt="450">
-
+        <hr>
+    <img src="img/Magro.webp" alt="Davy Jones">
+        
     <h3>Davy Jones Atual Geração (incompleto)</h3>
-
-    <hr color="black">
-
-    <img src="img/cap.jpeg" alt="" width="500">
-
+        <hr>
+    <img src="img/cap.jpeg" alt="Davy Jones" width="500">
+        
     <h3>Davy Jones Patriota (CompostoV)</h3>
-
-    <hr color="black">
-
-    <img src="img/cafe.jpeg" alt="" width="500">
-
+        <hr>
+    <img src="img/cafe.jpeg" alt="Davy Jones" width="500">
+        
     <h3>Davy Jones Buff (Monster de Café)</h3>
-
-    <hr color="black">
-
-    <img src="img/3pn85gzwchnf1.png" alt="" width="450">
-
+        <hr>
+    <img src="img/3pn85gzwchnf1.png" alt="Davy Jones" width="450">
+        
     <h3>Davy D. Jones (One Piece)</h3>
-
-    <hr color="black">
-
-    <img src="img/631802645_18090076883473205_2078692489167331146_n.jpg" alt="" width="500">
-
+        <hr>
+    <img src="img/631802645_18090076883473205_2078692489167331146_n.jpg" alt="Davy Jones" width="500">
+        
     <h3> Robinho Jones (Farmador de Aura)</h3>
-
-    <hr color="black">
-
+        <hr>
     <p>O Mago Jones sempre vai nos ajudar, não importa o tempo, nem o lugar, grite <b>"Jones"</b> que vamos te salvar.</p> <!-- "<p> </p tag para dar paragrafo"-->
     <br> <!-- "<br> Tag unica para dar mais espaço na pagina-->
     <p>Assista se estiver triste:</p>
-    <ul> <!-- "<ul> </ul>" Tag para fazer uma lista, use "<li> </li>" para os itens-->
+    <ul></ul> <!-- "<ul> </ul>" Tag para fazer uma lista, use "<li> </li>" para os itens-->
     
     <iframe width="560" height="315" src="https://www.youtube.com/embed/iogQ_97pmSY?si=zlEQJoKip1UvVoLW" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <hr>
+        <h1>Para fins de pesquisa responda o formulario:</h1>
 
-    <fieldset>   
-        <form action="">
-            <p>Qual seu Davy Jones favorito?</p>
-            <input type="text">
-            <p>Você Gosta do Robinho?</p>
-            <input type="radio" id="q1" name="Amigo">
-            <label for="radio">Sim</label>
-            <input type="radio" id="q1" name="Amigo">
-            <label for="radio">Não</label>
-            <p>Nome Completo:</p>
-            <input type="text">
-            <p>CPF:</p>
-            <input type="text">
-            <p>Endereço:</p>
-            <input type="text">
-            <p>Horario que custuma não ter ninguém em casa:</p>
-            <label for="Horario">Escolha</label>
-                <select name="Horario" id="a1">
-                    <option value="s1">00:00</option>
-                    <option value="s2">01:00</option>
-                    <option value="s3">02:00</option>
-                    <option value="s4">03:00</option>
-                    <option value="s5">04:00</option>
-                    <option value="s6">05:00</option>
-                    <option value="s7">06:00</option>
-                    <option value="s8">14:00</option>
-                    <option value="s9">15:00</option>
-                    <option value="s10">16:00</option>
-                    <option value="s11">17:00</option>
-                    <option value="s12">18:00</option>
-                </select>
-                <a href="fodinha.html">Enviar</a>
-        </form>
-    </fieldset>
+        <form action="https://formspree.io/f/xzdjyjnd" method="POST" class="meu-form">
+    <p>Qual seu Davy Jones favorito?</p>
+    <input type="text" id="davy" name="davy">
+
+    <p>Você Gosta do Robinho?</p>
+<div class="radio-group">
+  <input type="radio" id="sim" name="amigo" value="sim">
+  <label for="sim">Sim</label>
+
+  <input type="radio" id="nao" name="amigo" value="nao">
+  <label for="nao">Não</label>
+</div>
+
+    <p>Nome Completo:</p>
+    <input type="text" id="nome" name="nome">
+
+    <p>CPF:</p>
+    <input type="text" id="cpf" name="cpf">
+
+    <p>Endereço:</p>
+    <input type="text" id="endereco" name="endereco">
+
+  <p>Quais dias não tem ninguém em casa?</p>
+
+<input type="checkbox" name="dias" value="segunda"> Segunda
+<input type="checkbox" name="dias" value="terca"> Terça
+<input type="checkbox" name="dias" value="quarta"> Quarta
+<input type="checkbox" name="dias" value="quinta"> Quinta
+<input type="checkbox" name="dias" value="sexta"> Sexta
+<input type="checkbox" name="dias" value="sabado"> Sábado
+
+    <p>Qual horário que a casa fica vazia?:</p>
+    <label for="horario"></label>
+    <select id="horario" name="horario">
+        <option>00:00</option>
+        <option>01:00</option>
+        <option>02:00</option>
+        <option>03:00</option>
+        <option>04:00</option>
+        <option>05:00</option>
+        <option>06:00</option>
+        <option>14:00</option>
+        <option>15:00</option>
+        <option>16:00</option>
+        <option>17:00</option>
+        <option>18:00</option>
+    </select>
+
+    <br><br>
+    <button type="submit">Enviar</button>
+    </form>
 </body>
 </html>

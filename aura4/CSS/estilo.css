@@ -1,4 +1,8 @@
-hr {color: black}
+hr {
+  border: none;
+  height: 3px;
+  background: linear-gradient(to right, transparent, rgb(0, 0, 0), transparent);
+}
 
 h1, h2 {color:rgb(0, 0, 0);
     font-family: Helvetica;
@@ -12,10 +16,36 @@ h3 {color: rgb(0, 0, 0);
 }
 p {color: rgb(0, 0, 0);}
 
+.meu-form {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: auto;
+}
+
+input[type="text"], select {
+  width: 210px;
+  border: 2px solid rgb(151, 29, 29);
+  border-radius: 10px;
+  padding: 6px;
+  background-color: #ffffff;
+  color: #000000;
+  caret-color: #ff0000;
+}
+input:focus, select:focus {
+  border-color: #e50000;
+  box-shadow: 0 0 10px #430012;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+  margin: 5px;
+}
+
 body{
     text-align: center;
     background: linear-gradient(to bottom, rgb(151, 29, 29), brown )
-
 }
 
 
